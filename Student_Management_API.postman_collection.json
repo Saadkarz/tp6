@@ -1,0 +1,99 @@
+{
+  "info": {
+    "name": "Student Management API",
+    "description": "Collection Postman pour tester l'API de gestion des étudiants",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST - Créer un étudiant",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nom\": \"Dupont\",\n  \"prenom\": \"Jean\",\n  \"dateNaissance\": \"2000-01-15\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/students/save",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students", "save"]
+        },
+        "description": "Créer un nouvel étudiant dans la base de données.\n\nRéponse attendue: 201 Created avec l'étudiant créé"
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Tous les étudiants",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/students/all",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students", "all"]
+        },
+        "description": "Récupérer la liste complète de tous les étudiants.\n\nRéponse attendue: 200 OK avec la liste des étudiants"
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Compter les étudiants",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/students/count",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students", "count"]
+        },
+        "description": "Obtenir le nombre total d'étudiants.\n\nRéponse attendue: 200 OK avec le nombre"
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Étudiants par année",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/students/byYear",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students", "byYear"]
+        },
+        "description": "Récupérer les étudiants regroupés par année.\n\nRéponse attendue: 200 OK avec les données groupées"
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE - Supprimer un étudiant",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/students/delete/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students", "delete", "1"]
+        },
+        "description": "Supprimer un étudiant par son ID.\n\nRemplacez '1' par l'ID de l'étudiant à supprimer.\n\nRéponse attendue: 204 No Content si réussi, 404 Not Found si non trouvé"
+      },
+      "response": []
+    }
+  ]
+}
+
