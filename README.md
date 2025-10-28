@@ -328,19 +328,17 @@ DELETE http://localhost:8080/students/delete/1
 
 ## 📸 Captures d'Écran
 
-### 1️⃣ Résultat des Tests Unitaires
+### 1️ Résultat 
 
-![Tests Unitaires](screenshots/test-results.png)
+<img width="1914" height="1185" alt="Screenshot 2025-10-28 150022" src="https://github.com/user-attachments/assets/b0f9c763-e179-4805-b4cb-f2b86247f3c6" />
 
-**Description** : Exécution réussie de tous les tests unitaires (JUnit 5 + Mockito)  
-**Commande** : `mvnw.cmd test`  
-**Résultat attendu** : 15 tests passés, 0 échecs
 
 ---
 
 ### 2️⃣ Test POST - Création d'un Étudiant
 
-![Requête POST Postman](screenshots/postman-post.png)
+<img width="1842" height="1145" alt="Screenshot 2025-10-28 150239" src="https://github.com/user-attachments/assets/4478781c-8dba-4e69-a2f7-4f9f60af9dc8" />
+
 
 **Endpoint** : `POST http://localhost:8080/students/save`  
 **Body (JSON)** :
@@ -357,7 +355,8 @@ DELETE http://localhost:8080/students/delete/1
 
 ### 3️⃣ Test GET - Liste de Tous les Étudiants
 
-![Requête GET Postman](screenshots/postman-get.png)
+![Requête GET Postman]<img width="1790" height="1087" alt="Screenshot 2025-10-28 150323" src="https://github.com/user-attachments/assets/c5768766-f9ab-418b-a6fa-82d38c0ce1f5" />
+
 
 **Endpoint** : `GET http://localhost:8080/students/all`  
 **Réponse** : `200 OK` avec un tableau JSON contenant tous les étudiants
@@ -384,7 +383,8 @@ DELETE http://localhost:8080/students/delete/1
 
 ### 4️⃣ Test DELETE - Suppression d'un Étudiant
 
-![Requête DELETE Postman](screenshots/postman-delete.png)
+![Requête DELETE Postman]( <img width="1631" height="1015" alt="Screenshot 2025-10-28 150352" src="https://github.com/user-attachments/assets/16ae2267-d654-49ba-baa6-7d1bd8a6c193" />
+  )
 
 **Endpoint** : `DELETE http://localhost:8080/students/delete/{id}`  
 **Exemple** : `DELETE http://localhost:8080/students/delete/1`  
@@ -490,11 +490,6 @@ mvnw.cmd test -Dtest=StudentControllerAdvancedTest
 
 ---
 
-## 📝 Licence
-
-Ce projet est développé à des fins éducatives dans le cadre d'un cours sur Spring Boot et les architectures REST.
-
----
 
 ## 🎓 Compétences Acquises
 
